@@ -10,7 +10,7 @@
 
 Try the interactive web calculator in your browser at no cost, or download the unlocked Excel spreadsheet for ongoing monthly payroll cycles (backed by a 30-day money-back guarantee).
 
-> 🌐 **Free Browser Calculator** → [Launch the Free Interactive Payroll & Workforce Capacity Planning Dashboard in Your Browser (HTML Web App, No Login Required)](https://hyvoid.github.io/workforce-planning-payroll-excel-dashboard/)
+> 🌐 **Free Browser Calculator** → [Launch the Free Interactive Payroll & Workforce Capacity Planning Dashboard in Your Browser (HTML Web App, No Login Required)](https://hyvoid.github.io/workforce-payroll-planning-/)
 >
 > 📥 **Ready-to-Use Excel Template** → [Download the Automated Enterprise Payroll Tracker & Staffing Capacity Planning Excel Template (.xlsx for Excel 2021+ / Microsoft 365)](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=payroll-workforce-planning)
 
@@ -157,7 +157,7 @@ You do not need an MBA or a finance degree to run smart workforce analytics. Mos
 
 - 🛒 **Browse Our Full Toolkit Catalog on Gumroad:** [Explore Ready-to-Use Excel Financial Models, Cash Flow Dashboards & Estimating Templates at Theseus Workshop (theseusworkshop.com)](https://www.theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20footer&utm_content=payroll-workforce-planning)
 - 📥 **Get This Workforce & Payroll Toolkit:** [Download the Full Enterprise Payroll Tracker & Workforce Capacity Planning Excel Template (.xlsx)](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20footer&utm_content=payroll-workforce-planning)
-- 🌐 **Try the Live Browser Version:** [Open the Free Interactive Workforce Capacity & Payroll Dashboard (HTML)](https://hyvoid.github.io/workforce-planning-payroll-excel-dashboard/)
+- 🌐 **Try the Live Browser Version:** [Open the Free Interactive Workforce Capacity & Payroll Dashboard (HTML)](https://hyvoid.github.io/workforce-payroll-planning-/)
 
 
 ---
