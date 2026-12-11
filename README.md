@@ -1,268 +1,276 @@
 # Payroll Tracker & Workforce Capacity Planning Excel Template | Employee Overtime, FTE & Labor Cost Calculator
-<img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/f36d608b-7a02-4a4b-b72a-ec7702d528f5" />
 
+<img width="1920" height="790" alt="Payroll Tracker and Workforce Capacity Planning Excel Dashboard" src="https://github.com/user-attachments/assets/f36d608b-7a02-4a4b-b72a-ec7702d528f5" />
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Microsoft%20Excel-success)
+![Platform](https://img.shields.io/badge/Platform-Microsoft%20Excel%202021%2B%20%2F%20365-success)
 ![Tool](https://img.shields.io/badge/Tool-Payroll%20%26%20Workforce%20Planning-blue)
 
-**This ready-to-use payroll tracker Excel template and workforce capacity planning spreadsheet helps small business owners, HR generalists, and operations managers calculate monthly labor costs, track employee overtime hours, and monitor Full-Time Equivalent (FTE) staffing capacity in under 1 minute. Built with automated dynamic array formulas for Microsoft 365 and Excel 2021+, this plug-and-play employee hours tracker and labor cost calculator requires zero macro setup, zero formula dragging, and zero data analysis background—just copy and paste your raw timesheet data to generate an executive payroll and staffing bandwidth dashboard.**
+**A structured payroll tracker and workforce capacity planning Excel workbook designed for small business owners, HR generalists, payroll administrators, and operations managers.** It connects monthly labor costs, employee overtime hours (`1.5x` and `2.0x`), and Full-Time Equivalent (FTE) contracted hours in one macro-free `.xlsx` file—turning raw timesheet exports into clear visibility over departmental payroll spend, overtime leakage, and remaining staffing capacity.
 
-Try the interactive web calculator in your browser at no cost, or download the unlocked Excel spreadsheet for ongoing monthly payroll cycles (backed by a 30-day money-back guarantee).
+Built with native Microsoft 365 and Excel 2021+ dynamic array formulas (`LET`, `XLOOKUP`, `SUMIFS`, `FILTER`), the workbook runs locally without VBA macros, Power Query scripts, or manual formula dragging.
 
-> 🌐 **Free Browser Calculator** → [Launch the Free Interactive Payroll & Workforce Capacity Planning Dashboard in Your Browser (HTML Web App, No Login Required)](https://hyvoid.github.io/workforce-payroll-planning-/)
->
-> 📥 **Ready-to-Use Excel Template** → [Download the Automated Enterprise Payroll Tracker & Staffing Capacity Planning Excel Template (.xlsx for Excel 2021+ / Microsoft 365)](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=payroll-workforce-planning)
+**Try the workflow:** [Open the interactive product trial](https://hyvoid.github.io/workforce-payroll-planning-/) — Explore a representative payroll and capacity planning workflow in your browser. This browser experience demonstrates how the decision logic works; it does not include the full multi-department analysis, local data storage, or ongoing monthly tracking capabilities of the Excel workbook.
 
----
-
-## What Labor Cost, Overtime & Staffing Capacity Questions Does This Spreadsheet Answer?
-
-Processing monthly gross wages and tax deductions only tells you what money has already left your bank account. To prevent budget overruns and shift bottlenecks next month, managers need a unified **labor cost analysis and headcount planning spreadsheet** that connects payroll expenses with remaining working hours:
-
-- **FTE Capacity & Workload Burn Rate:** Which departments are burning through their **annual Full-Time Equivalent (FTE) contracted hours** faster than budgeted?
-- **Overtime Pay Leakage (1.5x & 2.0x Multipliers):** Is rising **monthly overtime expenditure** caused by a temporary seasonal rush or a permanent staffing shortage?
-- **Working-Hour Compliance & Burnout Prevention:** Which specific employees will hit their **annual working-hour compliance limits** before Q4 Peak Season?
-- **Gross Payroll Variance Breakdown:** Are surging **monthly labor costs** driven by base wage increases, unapproved overtime hours, or supplemental shift allowances?
-- **Project Bandwidth & Resource Allocation:** Can your current operations team take on new client orders this month using existing **unutilized staffing capacity**, or do you need to hire?
-- **Departmental Bottleneck Forecasting:** Which business unit will run out of available labor hours first during peak production months?
-
-Standard payroll software exports raw historical logs. This **Excel workforce management (WFM) dashboard** converts those raw timesheet rows into an automated **operational decision-support system (DSS)**. Because every calculation runs on native Excel dynamic array functions (`LET`, `XLOOKUP`, `SUMIFS`, `FILTER`) with zero VBA macros, the file opens cleanly on any modern desktop without security blocks or broken scripts.
+**Use the Excel workbench:** [Get the Full Excel Workbook (.xlsx)](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=payroll-workforce-planning) — Download the reusable, macro-free Excel template for ongoing monthly payroll cycles and multi-department staffing capacity analysis (Microsoft Excel 2021+ / Microsoft 365).
 
 ---
 
-## What It Helps You Track: HR & Operations Pain-to-Solution Mapping
+## Browser Demo vs. Full Excel Workbook at a Glance
 
-Use this structured reference table to see how specific **payroll tracking, overtime auditing, and staffing capacity problems** map directly to automated sheets inside the workbook:
+The browser trial experience and the Excel workbook are built around the same core workforce cost and capacity logic, but they serve different purposes. The browser trial lets you walk through a representative sample workflow online, while the Excel workbook provides the complete, reusable multi-department model for real monthly payroll and staffing data.
 
-| High-Frequency Operational Pain Point (What You Struggle With) | What This Excel Template Tracks (Automated Metrics & Formulas) | Immediate Management Solution (1-Minute Decision Output) |
+| Capability / Component | Browser Trial Experience (GitHub Pages) | Full Excel Workbook (`.xlsx`) |
 | :--- | :--- | :--- |
-| **Unexpected Monthly Overtime Budget Overruns** | Tracks regular hours vs. **1.5x and 2.0x overtime hours**, overtime-to-regular wage ratios, and departmental premium pay spikes. | **Real-Time Overtime Monitoring Dashboard** isolates whether overtime cost is a one-week anomaly or a chronic headcount shortage requiring a new hire. |
-| **Employee Burnout & Annual Hour Limit Violations** | Tracks **Year-to-Date (YTD) actual hours worked** against annual contracted FTE hours and custom utilization warning thresholds (e.g., 85% cap). | **Annual Contracted Hours Tracker** flags high-risk employees months before they breach labor law limits or burn out during busy seasons. |
-| **Messy Multi-Department Timesheet Consolidation** | Consolidates **base pay, overtime wages, and supplemental allowances** across up to 7 department tabs into a single master ledger. | **Automated Payroll Summary Engine** eliminates manual copy-paste errors and broken `VLOOKUP` links across shift supervisor spreadsheets. |
-| **Guesswork When Scheduling New Projects or Shifts** | Calculates **remaining annual available hours** per employee and net departmental **labor utilization rates (%)**. | **Staffing Capacity Forecaster** shows exact spare team bandwidth so you can assign new workloads to under-utilized teams at $0 extra hiring cost. |
-| **Inability to Explain Monthly Labor Cost Spikes** | Separates **fixed base salary costs** from **variable behavioral costs** (overtime multiples, shift differentials, bonuses). | **Departmental Labor Cost Variance View** gives finance and operations leads an instant breakdown for monthly budget reviews. |
+| **Best For** | Exploring how labor cost, overtime, and capacity metrics connect | Running ongoing monthly payroll audits and workforce capacity planning on real company data |
+| **Privacy & Offline Use** | Runs in your browser; intended for sample or synthetic test data only | Runs 100% locally in Microsoft Excel with no cloud upload required |
+| **Save & Reuse Work** | Session-only walkthrough; not designed for multi-month record keeping | Save locally and reuse across monthly pay periods with cumulative Year-to-Date (YTD) tracking |
+| **Core Calculation Logic** | Representative web demonstration of overtime and utilization logic | Complete native dynamic array calculation engine (`XLOOKUP`, `SUMIFS`, `LET`, `IFS`) |
+| **Multi-Department Consolidation** | Simplified preview scope | Up to 7 standardized departmental timesheet tabs (`Dept_1` – `Dept_7`) feeding 1 master ledger |
+| **Employee Master & Rate Control** | Limited sample roster | Centralized `Employee_Master` table managing IDs, base hourly rates, and annual contracted FTE hours |
+| **Annual Hours & Burnout Alerts** | Basic visual preview | Automated `Annual_Hours_Tracker` with customizable utilization thresholds (e.g., 85% warning cap) |
+| **Executive Reporting & Charts** | Illustrative dashboard view | Print-ready `Payroll_Summary` and `Dashboard` views separating base pay, overtime premiums, and allowances |
+| **Access** | [Open Interactive Trial](https://hyvoid.github.io/workforce-payroll-planning-/) (Free) | [Get the Excel Workbook](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=payroll-workforce-planning) (One-time purchase) |
 
 ---
 
-## Quick Start Tutorial: How to Run Your Payroll & Capacity Analysis in 1 Minute (4 Simple Steps)
+## What It Helps You Track
 
-You do not need advanced Excel skills, pivot table training, or financial modeling experience to use this tool. The underlying workforce math is complex, **but all lookup rules, overtime multipliers, and dynamic array formulas are pre-built and auto-expanding**. You do not even need to double-click cell corners or drag formulas down rows—paste your data and the dashboard updates itself immediately.
+Standard payroll software records what has already been paid, but rarely shows how much usable staffing bandwidth remains for the rest of the year. This workbook connects financial payroll logs with operational hour capacity so managers can answer recurring labor questions before budget overruns or shift bottlenecks occur:
 
-### Step 1: Set Your Global Payroll & Overtime Rules Once
-Open the `Settings` tab to enter your company baseline parameters:
+- **FTE Capacity & Workload Burn Rate:** Which departments are consuming their annual contracted FTE hours faster than planned?
+- **Overtime Pay Leakage (`1.5x` & `2.0x`):** Is rising monthly overtime spend caused by a short-term seasonal spike or a structural staffing shortage?
+- **Working-Hour Compliance & Burnout Risk:** Which employees are on pace to reach annual contracted hour limits before peak season?
+- **Gross Payroll Variance Breakdown:** Are monthly labor cost increases driven by base wages, overtime multipliers, or supplemental shift allowances?
+- **Resource Allocation & Hiring Timing:** Does an adjacent team have spare contracted capacity to absorb new work, or is additional headcount justified?
+
+### Pain-to-Capability Mapping
+
+| Operational Pain Point / Question | What the Excel Workbook Tracks | Management Decision Supported |
+| :--- | :--- | :--- |
+| **Unexpected Monthly Overtime Budget Overruns** | Separates regular hours from `1.5x` and `2.0x` overtime hours, overtime-to-regular wage ratios, and departmental premium pay spikes. | **Overtime Monitoring View** distinguishes one-off seasonal spikes from chronic staffing shortages requiring a hire. |
+| **Employee Burnout & Annual Hour Limit Violations** | Tracks Year-to-Date (YTD) actual hours worked against annual contracted FTE hours and configurable warning thresholds (e.g., 85%). | **Annual Contracted Hours Tracker** flags high-risk staff early enough to rebalance shifts before peak season. |
+| **Messy Multi-Department Timesheet Consolidation** | Consolidates base pay, overtime wages, and supplemental allowances across up to 7 department sheets into one master summary. | **Automated Payroll Summary Engine** reduces manual merging and fragile `VLOOKUP` links across supervisor spreadsheets. |
+| **Guesswork When Scheduling New Projects or Shifts** | Calculates remaining annual available hours per employee and net departmental labor utilization rates (%). | **Staffing Capacity View** identifies spare team bandwidth so work can be reallocated before authorizing overtime or new hires. |
+| **Difficulty Explaining Monthly Labor Cost Spikes** | Splits fixed base salary costs from variable costs (overtime premiums, shift differentials, and allowances). | **Departmental Labor Cost Breakdown** provides finance and operations leads with a clear variance view for monthly reviews. |
+
+---
+
+## Quick Start Workflow
+
+The workbook uses pre-built, auto-expanding Excel formulas so you do not need to write macros, rebuild pivot tables, or manually drag formulas down rows each month.
+
+### Step 1: Configure Global Payroll & Overtime Rules
+Open the `Settings` worksheet once to define your baseline operating parameters:
 - Fiscal year start month and planning horizon
-- Standard overtime pay multipliers (e.g., `1.5x` standard overtime, `2.0x` holiday/weekend rate)
-- Employee capacity utilization alert threshold (e.g., trigger warning at `85%` of annual contracted hours)
-- Local currency symbol and departmental names
+- Standard overtime multipliers (e.g., `1.5x` standard overtime, `2.0x` weekend/holiday rate)
+- Utilization warning thresholds (e.g., flag employees exceeding `85%` of annual contracted hours)
+- Currency symbol and department names
 
-*Result:* Every dashboard chart, compliance alert, and payroll table updates automatically across the entire workbook.
+*Output:* Global rules automatically propagate to every calculation table, compliance flag, and dashboard chart.
 
-### Step 2: Copy and Paste Your Employee Roster & Monthly Timesheets
-Paste your staff list into the `Employee_Master` tab, then paste monthly timecard records into the department sheets:
-- Employee ID, Name, Department, and Annual Contracted Hours
-- Regular working hours logged for the pay period
+### Step 2: Paste Your Employee Roster & Monthly Timesheets
+Enter or paste your staff directory into `Employee_Master` (Employee ID, Name, Department, Hourly Rate, and Annual Contracted Hours). Then paste monthly pay-period data exported from ADP, Gusto, QuickBooks Payroll, Workday, BambooHR, or manual timeclocks into the relevant departmental tabs (`Dept_1` – `Dept_7`):
+- Regular working hours logged
 - Approved overtime hours (`1.5x` / `2.0x`)
-- Supplemental allowances or shift bonuses paid
+- Supplemental shift allowances or bonuses
 
-*Result:* Directly copy and paste raw CSV exports from **ADP, Gusto, QuickBooks Payroll, Workday, BambooHR, or manual timeclocks**. The pre-built dynamic formulas automatically match Employee IDs and expand to fit your row count—zero formula dragging required.
+*Output:* Pre-built `XLOOKUP` and `SUMIFS` formulas automatically match Employee IDs and expand to cover pasted rows.
 
-### Step 3: View Your Instant Labor Cost & Staffing Capacity Dashboard
-Click into `Payroll_Summary`, `Annual_Hours_Tracker`, or `Dashboard` to read your completed analysis:
-- Total monthly gross payroll expenditure (Base vs. Overtime vs. Allowances)
+### Step 3: Review Labor Cost, Overtime & Capacity Dashboards
+Navigate to `Payroll_Summary`, `Annual_Hours_Tracker`, and `Dashboard` to review:
+- Total monthly gross payroll split across Base Pay, Overtime Premiums, and Allowances
 - Remaining annual contracted hours per employee
-- Departmental FTE utilization percentage and workload balance
-- Automatic red/amber compliance flags for overworked staff
+- Departmental FTE utilization rates and workload balance
+- Red/amber status flags for over-utilized or under-utilized staff
 
-*Result:* Find your exact operational bottlenecks in **60 seconds** and screenshot or print the charts directly for your weekly management meeting.
+*Output:* Identify cost spikes, overtime concentrations, and staffing bottlenecks for weekly or monthly operations reviews.
 
-### Step 4: Reuse Monthly & Save Hours During Peak Season (Get the Excel File)
-When next month's pay period closes, paste the new month's timesheet rows. The template preserves historical months and updates your Year-to-Date (YTD) trajectory automatically.
+### Step 4: Append Monthly Pay Periods for Cumulative YTD Tracking
+At the close of each subsequent pay period, paste the new month's timesheet rows into the departmental input sheets. Historical records remain intact while YTD hours worked, remaining capacity, and cumulative labor cost trajectories update automatically.
 
-> 💡 **Turn Hours of Spreadsheet Wrestling into a 1-Minute Copy-Paste Routine:**
-> Why waste busy-season evenings fixing broken formulas or building pivot tables from scratch? Even if you have zero data analysis experience, this pre-engineered Excel model does the heavy mathematical lifting for you. Paste your raw payroll numbers, spot your key management decisions in 1 minute, and get back to running your core business.
->
-> 👉 **[Download the Full Reusable Payroll & Workforce Capacity Planning Excel Template (.xlsx) Here](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=workforce-planning-payroll-dashboard)** to save your company data locally, run unlimited monthly payroll analyses offline, and pay once with zero recurring SaaS fees.
+> **Note on the Browser Trial:** You can test a simplified version of Steps 1–3 with sample data in the [Browser Trial Experience](https://hyvoid.github.io/workforce-payroll-planning-/). Multi-department timesheet consolidation (up to 7 tabs), custom employee master tables, local saving, and ongoing monthly YTD tracking require the [Full Excel Workbook (.xlsx)](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=workforce-workforce-planning).
 
 ---
 
-## Comparison: Why Use This Automated Excel Template Over Manual Spreadsheets or Legacy HR Software?
+## The Business Logic & Methodology
 
-| Operational Scenario & Metric | Manual Excel Spreadsheets & Basic Payroll Exports (Without This Tool) | Automated Workforce Capacity & Payroll Excel Toolkit (With This Tool) |
+### The Industry Logic Behind Workforce Cost & Capacity Planning (and 3 Costly Blind Spots)
+
+> **Operational Principle:** Payroll accounting measures *cash already spent*; workforce capacity planning manages *contracted hours remaining*. Treating labor strictly as a backward-looking expense hides capacity constraints until overtime or missed deadlines force reactive spending.
+
+Standard accounting reports frequently obscure three operational blind spots:
+
+#### 1. The "Dollars Spent vs. Hours Left" Blind Spot
+- **What happens in practice:** An employee is contracted for 2,000 annual working hours. Heavy scheduling consumes 1,300 of those hours by June.
+- **Why the common approach fails:** Monthly payroll summaries only report current-period wages, so spending appears routine through mid-year.
+- **The consequence:** By Q4 peak season, key staff hit legal or contractual hour ceilings, forcing operations to halt work, pay `1.5x`–`2.0x` penalty rates, or hire emergency temporary labor.
+- **How this workbook addresses it:** Every logged hour is deducted from each employee's annual contracted hour pool in `Annual_Hours_Tracker`, exposing remaining hour inventory months in advance.
+
+#### 2. The "Blended Total Payroll" Blind Spot (Overtime Leakage)
+- **What happens in practice:** Monthly gross payroll rises steadily over a quarter, reviewed only as a single total labor expense line.
+- **Why the common approach fails:** Combining productive `1.0x` base hours with `1.5x` overtime, `2.0x` holiday pay, and ad-hoc allowances hides the unit cost of incremental output.
+- **The consequence:** Sustained overtime across a team can cost more in cash than adding a full-time hire at standard base rates—while accelerating fatigue and turnover.
+- **How this workbook addresses it:** `Payroll_Summary` separates every dollar into **Base Pay**, **Overtime Premiums**, and **Allowances**, making it immediately clear whether a cost spike is a temporary rush or a structural headcount gap.
+
+#### 3. The "Siloed Department Scheduling" Blind Spot
+- **What happens in practice:** Department managers maintain isolated timesheet spreadsheets. Team A routinely approves overtime or requests new hires while Team B operates at 65% utilization.
+- **Why the common approach fails:** Without a centralized cross-department view, managers optimize only for their own shift roster.
+- **The consequence:** The organization pays premium overtime rates in one unit while paying for unutilized contracted hours in another.
+- **How this workbook addresses it:** Consolidating up to 7 department sheets into a single **Labor Utilization Rate (%)** dashboard highlights overloaded teams (`>85%`) alongside teams with spare bandwidth (`<70%`).
+
+---
+
+### Why Understanding Workforce Capacity Is Easy — But Applying It Yourself Breaks Down
+
+Tracking hours multiplied by pay rates is simple for one employee in one month. In real operations, keeping payroll costs, rate changes, overtime multipliers, and annual capacity limits synchronized across multiple departments quickly breaks ad-hoc spreadsheets.
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
 | :--- | :--- | :--- |
-| **Monthly Payroll & Overtime Auditing** | Bookkeepers audit gross wages only *after* accounting periods close and cash is spent, leaving zero room to prevent overtime budget overruns. | Continuous pay-period tracking of **base pay, 1.5x/2.0x overtime premiums, and allowances** highlights cost spikes before the quarterly budget is blown. |
-| **Formula Maintenance & Data Entry** | Users spend hours dragging formulas down rows, fixing broken `#REF!` and `VLOOKUP` errors, and manually updating chart ranges every month. | Pre-built **native dynamic array formulas** auto-match pasted rows and auto-update all KPI charts—**no double-clicking or dragging formulas required**. |
-| **Annual Contracted Hours & Compliance** | Shift managers track FTE hours on disconnected scratchpads, discovering working-hour compliance violations only when employees burn out or quit. | Automatic calculation of **YTD hours worked vs. annual contracted limits** triggers instant visual alerts when staff cross your 85% utilization threshold. |
-| **Multi-Department Data Consolidation** | HR and Finance waste 1–2 days per month merging inconsistent timesheet tabs from 5 to 7 different department leads. | Up to **7 standardized departmental input tabs** automatically feed a single centralized master dashboard upon pasting raw CSV timecard data. |
-| **Headcount & Hiring Decision Timing** | Managers request new hires based on gut feeling or single-week busy spikes without checking if neighboring teams have spare hours. | Side-by-side **departmental FTE utilization rates** prove whether you need new headcount or can reallocate tasks to teams with remaining capacity. |
+| **Multi-Department Timesheet Consolidation** | Merging 5–7 supervisor tabs with inconsistent columns causes broken cell references (`#REF!`) and double-counted rows. | Standardized input tables (`Dept_1` – `Dept_7`) feed a centralized aggregation layer via structured `SUMIFS` references. |
+| **Mid-Year Wage & Rate Changes** | Hardcoding hourly rates inside monthly timecard tabs makes retroactive checks unreliable and forces manual edits across sheets. | `Employee_Master` acts as the single source of truth; downstream payroll ledgers pull rates dynamically using `XLOOKUP`. |
+| **Tiered Overtime Multipliers (`1.5x` / `2.0x`)** | Embedding multipliers directly inside individual row formulas makes policy changes error-prone and difficult to audit. | Overtime multipliers are controlled centrally in `Settings` and applied consistently across all departmental calculations. |
+| **Annual Contracted Hours vs. YTD Burn** | Tracking monthly hours without rolling YTD deductions misses cumulative burnout risk until compliance limits are breached. | `Annual_Hours_Tracker` continuously reconciles YTD hours against each employee's FTE target and triggers automated risk flags. |
+| **Growing Roster & Row Expansion** | Pasting new monthly rows requires manually dragging formulas down and resizing chart ranges, often omitting the newest records. | Native Excel dynamic array formulas and structured table references automatically expand to include pasted timesheet data. |
 
 ---
 
-## Who Is This Payroll & Capacity Planning Excel Template For? (By Role & Search Scenario)
+### Everyday DIY Spreadsheets vs. This Workbook
 
-This plug-and-play spreadsheet is built for managers, business owners, and analysts who have raw timesheet or payroll exports (from ADP, Gusto, Paychex, QuickBooks, or Rippling) and need immediate **cost control and workload visibility** without paying $5,000+/year for enterprise Workforce Management (WFM) software:
-
-- **Small Business Owners & Startup Founders looking for a `Simple Monthly Payroll & Overtime Tracker Excel Sheet`:** Stop guessing why monthly payroll keeps creeping up. Paste your pay-run numbers to see exact regular pay vs. overtime pay across your team in 1 minute.
-- **HR Managers & People Ops Leads searching for an `Annualized Hours & Employee Utilization Tracking Template`:** Monitor YTD working hours against annual FTE contracts, prevent staff burnout, and stay ahead of labor law maximum hour limits.
-- **Payroll Administrators & Bookkeepers needing a `Multi-Department Timesheet Consolidation Spreadsheet`:** Aggregate regular hours, overtime multipliers, and shift allowances across up to 7 departments into one clean summary table without writing a single macro.
-- **Operations, Warehouse & Shift Managers seeking a `Staffing Capacity & Workload Planning Calculator`:** Check how many usable labor hours each team has left before peak season so you can balance shift schedules and avoid last-minute overtime panics.
-- **Finance Directors, Accountants & Fractional CFOs needing a `Labor Cost Variance & Headcount Budget Model`:** Audit departmental labor burn rates, separate structural wage growth from overtime leakage, and deliver board-ready workforce charts to clients.
-
----
-
-## When Do You Need a Ready-to-Use Employee Hours & Labor Cost Spreadsheet? (Common Scenarios)
-
-If you recognize any of these everyday operational situations, this template gives you an immediate fix today:
-
-1. **"My monthly payroll bill went up 18%, and I can't tell which department or overtime shift caused it."** → Paste your monthly timecards to instantly rank departments by overtime ratio and allowance spend.
-2. **"We are entering Q3/Q4 peak season and I don't know if my current staff can handle the extra orders."** → Check the **Remaining Annual Capacity** column to see exact available hours per team before committing to new hires.
-3. **"I hate spending my Friday afternoon fixing broken Excel formulas and updating pivot tables for Monday's ops meeting."** → Paste your raw data into the pre-formatted input tables and let the automated dashboard generate your meeting visuals in 60 seconds.
-4. **"Our payroll service processes paychecks fine, but its reporting dashboards are useless for capacity planning."** → Export your raw CSV timecard file from your payroll provider, drop it into this workbook, and get the strategic capacity view your payroll software leaves out.
+| Real-World Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Monthly Payroll & Overtime Auditing** | Bookkeepers review total gross wages after the pay period closes, spotting overtime overruns only after cash is spent. | Continuously separates **base pay, `1.5x`/`2.0x` overtime premiums, and allowances** per period so cost spikes surface early. |
+| **Monthly Data Entry & Maintenance** | Staff spend time fixing broken `VLOOKUP` formulas, dragging down rows, and manually updating pivot ranges each month. | Pre-configured **native dynamic array formulas** auto-match Employee IDs and refresh KPI views upon pasting CSV exports. |
+| **Annual Hours & Burnout Monitoring** | Shift leads track FTE limits on disconnected scratchpads, noticing overwork only when staff burn out or request leave. | Automatically compares **YTD hours worked vs. annual contracted limits** and flags employees crossing configurable utilization thresholds. |
+| **Cross-Department Consolidation** | HR and Finance manually stitch together inconsistent files from multiple department leads before management meetings. | Consolidates up to **7 standardized departmental input tabs** into one unified executive summary and dashboard. |
+| **Headcount & Hiring Decisions** | Hiring requests rely on gut feel or single-week rushes without visibility into neighboring teams' spare capacity. | Displays side-by-side **departmental FTE utilization rates** to verify whether work can be reallocated before adding headcount. |
 
 ---
 
-## The Business Logic & Methodology: 3 Hidden Payroll Blind Spots Explained Simply
+## Who Uses This Workbook & Supported Scenarios
 
-You do not need an MBA or a finance degree to run smart workforce analytics. Most businesses lose money on labor because standard accounting reports hide three simple operational truths. Here is the plain-English business logic built into this Excel template—and how it protects your profit margin:
+### Intended Users
+- **Small Business Owners & Founders:** Track monthly regular pay vs. overtime pay and understand what drives payroll increases without deploying complex enterprise HR suites.
+- **HR Generalists & People Ops Leads:** Monitor YTD hours against annual FTE contracts, manage workload balance, and flag burnout or working-hour compliance risks early.
+- **Payroll Administrators & Bookkeepers:** Consolidate regular hours, overtime multipliers, and shift allowances across up to 7 departments into one clean summary without VBA macros.
+- **Operations, Warehouse & Shift Managers:** Measure remaining annual labor hours per team before peak season to balance schedules and reduce avoidable overtime.
+- **Finance Leads, Accountants & Fractional CFOs:** Audit departmental labor burn rates, separate structural wage growth from overtime leakage, and prepare clear workforce reviews.
 
-### 1. Blind Spot #1: Tracking "Dollars Spent" Hides "Hours Left" (Treating Labor Like an Inventory of Hours)
-* **The Objective Fact:** Standard payroll software only counts money *after* you spend it. It treats labor like an open-ended monthly bill rather than a fixed bucket of hours you bought for the year.
-* **Why This Costs You Money:** Suppose an employee is contracted for 2,000 working hours per year. If poor shift scheduling burns 1,300 of those hours by June, a standard monthly accounting report still looks normal—until October arrives and the employee hits their legal or contractual hour ceiling during your busiest sales quarter. You are then forced to halt orders, pay 1.5x–2.0x overtime rates, or pay recruiter fees for emergency temps.
-* **How the Template Solves It Automatically:** The workbook deducts every logged hour from each employee's **Annual Contracted Hours** pool. You see your exact **Remaining Hour Inventory** every month, giving you months of lead time to rebalance workloads before a staffing crunch hits.
+### Common Supported Scenarios
+1. **Explaining an unexpected payroll spike:** Paste monthly timecards to rank departments by overtime ratio and supplemental allowance spend.
+2. **Pre-peak-season capacity checks:** Review remaining annual contracted hours per team before committing to seasonal orders or new hires.
+3. **Bridging payroll software reporting gaps:** Export raw CSV timecard logs from ADP, Gusto, QuickBooks Payroll, Paychex, or Rippling and drop them into the workbook for strategic capacity analysis.
+4. **Standardizing multi-team reporting:** Give up to 7 department leads a consistent input structure that rolls up cleanly for weekly or monthly ops reviews.
 
-### 2. Blind Spot #2: A Single "Total Payroll" Number Hides Overtime Leakage (Base Pay vs. Variable Overtime)
-* **The Objective Fact:** Looking at "Total Monthly Gross Pay" mixes productive base hours with expensive penalty hours (1.5x overtime, 2.0x holiday pay, and ad-hoc allowances).
-* **Why This Costs You Money:** Paying 1.5x overtime across a 10-person team for three straight months often costs more in pure cash than hiring one additional full-time employee at standard 1.0x base pay—while physically exhausting your best workers and driving up turnover.
-* **How the Template Solves It Automatically:** The calculation engine splits every dollar into **Structural Base Pay**, **Overtime Premiums**, and **Allowances**. In one glance, you know whether high labor costs come from a temporary two-week rush (keep current headcount) or a permanent workload shortage (cheaper to hire a new team member).
-
-### 3. Blind Spot #3: Paying Overtime in One Team While Another Team Has Spare Bandwidth (Siloed Scheduling)
-* **The Objective Fact:** When department managers track schedules in separate spreadsheets, Team A routinely approves expensive overtime or requests new hires while Team B sits at 65% capacity.
-* **Why This Costs You Money:** Every hour of overtime paid while another qualified team has unused contracted hours is a direct, avoidable deduction from your company's net profit.
-* **How the Template Solves It Automatically:** By pulling up to 7 departments into one side-by-side **Labor Utilization Rate (%)** comparison, you immediately spot which teams are overloaded (>85% capacity) and which teams have spare bandwidth (<70% capacity) to absorb upcoming work at $0 additional labor cost.
-
----
-
-## Technical Specifications & File Compatibility
-
-- **Format:** Native `.xlsx` workbook + interactive browser HTML preview
-- **Excel Compatibility:** Microsoft Excel 2021+, Microsoft 365 (Windows & Mac) using native dynamic array functions
-- **Macros / VBA:** 100% Macro-Free (`.xlsx` format—no security warnings, IT blocks, or broken VBA scripts)
-- **Capacity:** Pre-configured for multi-department consolidation (up to 7 localized department tabs feeding 1 centralized executive dashboard)
+### Scope & Boundaries
+- **What it is built for:** Post-export payroll cost breakdown, overtime analysis, annual contracted hour tracking, and departmental staffing capacity planning.
+- **What it does not replace:** Statutory payroll tax withholding calculations, direct deposit processing, legal timeclock compliance systems, or formal HRIS record-keeping.
 
 ---
 
-## About Theseus Workshop | Ready-to-Use Business Decision Tools
+## Technical Details
 
-**Theseus Workshop** (*Pure utility. Zero fluff.*) builds lightweight, plug-and-play Excel financial models, parametric cost estimators, and operational decision dashboards for founders, operations leads, and finance teams. We replace bloated enterprise software and fragile scratchpad spreadsheets with clean, zero-macro Microsoft 365 tools that deliver immediate management clarity in under 1 minute.
-
-- 🛒 **Browse Our Full Toolkit Catalog on Gumroad:** [Explore Ready-to-Use Excel Financial Models, Cash Flow Dashboards & Estimating Templates at Theseus Workshop (theseusworkshop.com)](https://www.theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20footer&utm_content=payroll-workforce-planning)
-- 📥 **Get This Workforce & Payroll Toolkit:** [Download the Full Enterprise Payroll Tracker & Workforce Capacity Planning Excel Template (.xlsx)](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20footer&utm_content=payroll-workforce-planning)
-- 🌐 **Try the Live Browser Version:** [Open the Free Interactive Workforce Capacity & Payroll Dashboard (HTML)](https://hyvoid.github.io/workforce-payroll-planning-/)
-
-
----
-
-## Technical Architecture & Formula Reference
+- **File Format:** Native `.xlsx` workbook (macro-free) + GitHub Pages browser trial experience
+- **Excel Compatibility:** Microsoft Excel 2021+ and Microsoft 365 (Windows & Mac)
+- **Macros / VBA:** None (100% macro-free; no Power Query dependencies or security prompt blocks)
+- **Structural Capacity:** Pre-configured for up to 7 departmental input tabs rolling into 1 centralized master summary and executive dashboard
 
 <details>
-<summary>For Excel Developers, Financial Modelers, and Data Analysts</summary>
+<summary>Expand Technical Architecture & Formula Reference (for Excel Developers & Analysts)</summary>
 
 ### Relational Workbook Architecture
 
-The spreadsheet operates on a strict separation of concerns: Configuration, Master Data, Transactional Input, and Aggregated Presentation. This ensures high data integrity and zero formula overwriting during monthly updates.
+The workbook enforces separation of concerns across five layers—Configuration, Master Data, Transactional Input, Data Aggregation, and Presentation—to reduce accidental formula overwrites during monthly updates.
 
 | Architectural Layer | Assigned Worksheets | Core Technical Function |
-|---------------------|---------------------|-------------------------|
-| **Global Parameters** | `Settings` | Centralized variables (Fiscal Year, Overtime Multiplier, KPI Thresholds). |
-| **Master Data Management**| `Employee_Master` | Primary key database for Employee IDs, Base Rates, and Annual FTE Targets. |
-| **Transactional Input** | `Dept_1` – `Dept_7` | Isolated monthly timecard entry environments for front-line managers. |
-| **Data Aggregation** | `Payroll_Summary`, `Annual_Hours_Tracker` | Cross-sheet data modeling utilizing dynamic arrays, `SUMIFS`, and utilization algorithms. |
-| **Presentation UI** | `Dashboard` | Read-only executive summaries, conditional formatting, and chart plotting. |
+| :--- | :--- | :--- |
+| **Global Parameters** | `Settings` | Centralized variables (Fiscal Year, Overtime Multipliers, Utilization Thresholds, Department Names). |
+| **Master Data Management** | `Employee_Master` | Primary key table for Employee IDs, Base Hourly Rates, Departments, and Annual Contracted FTE Hours. |
+| **Transactional Input** | `Dept_1` – `Dept_7` | Isolated monthly timecard entry tables for departmental leads or CSV paste-ins. |
+| **Data Aggregation** | `Payroll_Summary`, `Annual_Hours_Tracker` | Cross-sheet modeling using native dynamic arrays, `SUMIFS`, and YTD utilization calculations. |
+| **Presentation UI** | `Dashboard` | Read-only executive summaries, conditional formatting alerts, and summary charts. |
 
 ### Core Calculation Logic
 
-The tool strictly utilizes native Microsoft 365 / Excel 2021+ functions. **Zero macros (VBA) or Power Query dependencies.**
+All formulas use native Microsoft 365 / Excel 2021+ functions with zero VBA macros or external add-ins.
 
-#### Employee Data Retrieval (XLOOKUP)
+#### Employee Rate Retrieval (`XLOOKUP`)
 ```excel
 =XLOOKUP(Employee_ID, Employee_Master[Employee_ID], Employee_Master[Hourly_Rate], 0, 0)
-
 ```
+*Ensures downstream payroll calculations reflect rate updates made in `Employee_Master`.*
 
-*Ensures downstream payroll ledgers instantly reflect rate changes made in the Master dataset.*
-
-#### Cross-Department Gross Payroll Aggregation
-
+#### Cross-Department Gross Payroll Aggregation (`SUMIFS`)
 ```excel
-=SUMIFS(Dept_1[Gross_Pay], Dept_1[Employee_ID], [@Employee_ID]) + SUMIFS(Dept_2...
-
+=SUMIFS(Dept_1[Gross_Pay], Dept_1[Employee_ID], [@Employee_ID]) + SUMIFS(Dept_2[Gross_Pay], Dept_2[Employee_ID], [@Employee_ID]) ...
 ```
+*Consolidates multi-department pay records into one master ledger without requiring manual pivot table refreshes.*
 
-*Creates a seamless enterprise roll-up without requiring complex pivot table refreshes.*
-
-#### Capacity Risk Classification Engine
-
+#### Capacity Risk Classification (`IFS`)
 ```excel
 =IFS(
     Utilization_Rate >= Settings!High_Threshold, "High Risk - Burnout",
     Utilization_Rate <= Settings!Low_Threshold, "Under-Utilized - Idle Capacity",
     TRUE, "Optimal Allocation"
 )
-
 ```
-
-*Drives the conditional formatting on the executive dashboard to highlight required interventions.*
+*Drives conditional formatting alerts on the executive dashboard to flag over-utilized and under-utilized teams.*
 
 </details>
 
 ---
 
-## Explore More Business Operations Templates
+## Questions, Feedback & Ongoing Product Updates
 
-I specialize in engineering lightweight, high-impact Excel decision-support models for complex operational workflows. Explore the broader toolkit ecosystem:
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest workflow improvements, report reproducible calculation issues, or follow product updates through the links below.
 
-* **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Which projects are drifting on time cost or margin? — Analyze project labor cost allocation and profitability across active project portfolios.
-* **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — Which operational dimension is costing the most revenue and does the financial leakage demand immediate intervention? — Convert structured cafe observations into a weighted diagnostic score financial leakage estimate and prioritized corrective action list.
-* **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — Is the menu consistently priced across all modifier combinations and sizes or are there hidden pricing errors waiting to surface? — Centralize restaurant menu configuration modifier pricing rules and POS-ready menu data into one governed source of truth.
-* **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — Which wedding planning tasks costs and timelines need coordination? — Coordinate vendor management task tracking and budget control across wedding planning workflows.
-* **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Is labor capacity being utilized efficiently or does the operation need different staffing or scheduling? — Transform production plans and labor data into capacity utilization labor cost allocation and staffing decisions.
-* **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — What does Cin7 operating data say about business performance? — Translate Cin7 inventory and operations data into actionable business performance insights.
-* **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Which employees and projects are at risk of delivery failure and where should management intervene before deadlines pass? — Connect annual work planning execution tracking weighted performance evaluation and management reporting into one continuous operational workflow.
-* **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — Which units are losing revenue through undetected vacancy and which turnovers need immediate action? — Transform booking records into live occupancy status vacancy intelligence and operational alerts across an entire rental portfolio.
-* **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — Are warehouse billing charges accurate and traceable to underlying operational records? — Calculate warehouse storage, handling, and transport charges into auditable customer billing statements.
-* **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — What is a defensible, auditable bid price for this commercial MEP project? — Estimate and track commercial MEP project costs from takeoff to final bid submission.
-* **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — Why does the SKU-level landed cost from my ERP differ from the freight forwarder's API, and which allocation method is causing the margin erosion? — Reconcile and benchmark landed cost calculations against a practitioner template to trace SKU-level cost allocation differences to their underlying accounting logic.
-* **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — Are our HOA funds being allocated correctly and are we on track with our budget? — Categorize transactions and generate budget variance reports for HOA financial management.
-* **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — What is my true total cost of homeownership, including all hidden expenses? — Calculate the total cost of homeownership by integrating mortgage, utilities, maintenance, and capital improvements.
-* **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Will my current crew be able to handle the workload when project dates shift and overlap? — Forecast crew demand and staffing gaps across a 12-month horizon to support capacity planning decisions.
-* **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — How will my construction project's cash flow and planned progress unfold over time based on the schedule? — Convert construction schedules and bid-item registers into automated S-curves, time-phased cost forecasts, and planned progress trackers.
-* **[shop-floor-mrp-kanban-excel-system](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system)** — Will our shift-level welding schedule run without line-stop material shortages? — Calculate BOM-driven material requirements and Kanban replenishment signals from shift-level production schedules.
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** Use the **Report a bug** issue form in this repository (please include the workbook/tool version, affected worksheet or workflow area, expected vs. actual result, and reproducible steps).
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+_Privacy & Data Handling Notice: Share synthetic or adequately de-identified sample data only. Do not upload real employee names, payroll IDs, salaries, bank details, tax identifiers, timesheets tied to identifiable workers, HR records, raw production workbooks, or screenshots containing sensitive information in public GitHub issues or discussions. For browser-based trial tools, do not infer data storage or retention behavior from the UI alone—use synthetic data only when testing._
 
 ---
 
-## Questions, Feedback & Product Updates
+## About Theseus Workshop
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome, including questions about how to use the workbook, workflow gaps, reproducible calculation problems, and ideas for improving the tool.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Please include the workbook / tool version, the relevant workflow area, expected vs. actual result, and reproducible steps.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
+- **Get this tool:** [Payroll Tracker & Workforce Capacity Planning Excel Template](https://www.theseusworkshop.com/l/ufscrp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20footer&utm_content=payroll-workforce-planning)
+- **Browse all toolkits:** [Theseus Workshop](https://www.theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20footer&utm_content=payroll-workforce-planning)
 
-Do not submit employee names, payroll IDs, salaries, bank details, tax identifiers, timesheets tied to identifiable workers, or HR records. Use fictitious employee IDs and synthetic pay data.
+### Companion Tools
 
-## Privacy & Data Handling Notice
+Explore related Theseus Workshop workbooks that support adjacent workforce, scheduling, and labor cost decisions:
 
-Please use synthetic or adequately de-identified examples when reporting an issue. Do not publish raw workbooks, customer / supplier / employee / tenant / property / investor / production / payroll / transaction records, confidential commercial data, credentials, or screenshots containing sensitive information in public GitHub issues or discussions.
+- **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Transform production plans and labor data into capacity utilization, labor cost allocation, and staffing decisions.
+- **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecast crew demand and staffing gaps across a 12-month horizon when project dates shift and overlap.
+- **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Connect annual work planning, execution tracking, and weighted performance evaluation into one operational workflow.
+- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Analyze project labor cost allocation, time drift, and profitability across active project portfolios.
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+---
 
 ## License
 
 Licensed under the **Apache License 2.0**.
 
-You are free to use, modify, and distribute this software framework for both commercial and private organizational use in accordance with the terms of the Apache License 2.0.
+Repository source files and documentation published in this GitHub repository are made available under the terms of the Apache License 2.0. The full downloadable commercial Excel workbook distributed via Theseus Workshop is subject to the access and license terms stated on its product page.
 
 Copyright © 2026.
 
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your workforce and payroll planning clearer, smoother, and more rewarding.
