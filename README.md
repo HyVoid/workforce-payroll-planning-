@@ -249,7 +249,7 @@ Explore related Theseus Workshop workbooks that support adjacent workforce, sche
 - **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — Transform production plans and labor data into capacity utilization, labor cost allocation, and staffing decisions.
 - **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — Forecast crew demand and staffing gaps across a 12-month horizon when project dates shift and overlap.
 - **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — Connect annual work planning, execution tracking, and weighted performance evaluation into one operational workflow.
-- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — Analyze project labor cost allocation, time drift, and profitability across active project portfolios.
+- **[project-timesheet-cost-calculator-excel](https://github.com/HyVoid/project-timesheet-cost-calculator-excel)** — Analyze project labor cost allocation, time drift, and profitability across active project portfolios.
 
 ---
 
