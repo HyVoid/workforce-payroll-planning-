@@ -226,7 +226,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** Use the **Report a bug** issue form in this repository (please include the workbook/tool version, affected worksheet or workflow area, expected vs. actual result, and reproducible steps).
+- **Report a bug or issue:** [Open the Report a bug issue form](https://github.com/HyVoid/workforce-payroll-planning-/issues/new?template=bug-report.yml) in this repository (please include the workbook/tool version, affected worksheet or workflow area, expected vs. actual result, and reproducible steps).
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy & Data Handling Notice: Share synthetic or adequately de-identified sample data only. Do not upload real employee names, payroll IDs, salaries, bank details, tax identifiers, timesheets tied to identifiable workers, HR records, raw production workbooks, or screenshots containing sensitive information in public GitHub issues or discussions. For browser-based trial tools, do not infer data storage or retention behavior from the UI alone—use synthetic data only when testing._
